@@ -5,7 +5,7 @@
 * Users can use a demo log in to try the site
 * When logging out, users are redirected to the Splash Page
 * Logged out users are redirected to the Splash page
-* * Users that aren't logged in can only access the Splash page that contains the Login/Sign up features
+  * Users that aren't logged in can only access the Splash page that contains the Login/Sign up features
 
 2. Businesses (CRUD)
 Create: Users can add Businesses
