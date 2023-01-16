@@ -7,22 +7,18 @@
 * Logged out users are redirected to the Splash page
   * Users that aren't logged in can only access the Splash page that contains the Login/Sign up features
 
-2. Businesses (CRUD)
-Create: Users can add Businesses
+## 2. Businesses (CRUD)
+* Create: Users can add Businesses
+  * There will be a button on the Nav Bar to "Add a Business"
+* Read: Users can view Businesses.
+* Update: Users can edit Businesses they've made.
+  * This will be done on the Business details page
+* Delete: Users can delete Businesses they've made.
+  * This will be done on the Business details page
+* Google Maps API
+  * When created each Business will generate a view of the Business on Google maps
 
-There will be a button on the Nav Bar to "Add a Business"
-Read: Users can view Businesses.
-
-Update: Users can edit Businesses they've made.
-
-This will be done on the Business details page
-Delete: Users can delete Businesses they've made.
-
-This will be done on the Business details page
-Google Maps API
-
-When created each Business will generate a view of the Business on Google maps
-Bonus
+## Bonus
 Logged in Users will have a "My Businesses" page that shows all their created Businesses on a Map
 Similar to Search Results but only shows the User's Businesses
 Will have Edit and Delete icons that will allow the User to Edit or Delete their Businesses
