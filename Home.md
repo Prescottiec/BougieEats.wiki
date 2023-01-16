@@ -1,4 +1,4 @@
-Welcome to the Bougie Eats wiki!
+# Welcome to the Bougie Eats wiki!
 
 This is based off of [Yelp](https://yelp.com/).
 
