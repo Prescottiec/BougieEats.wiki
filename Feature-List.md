@@ -1,11 +1,11 @@
 # MVP (Minimal Viable Product)
 
-## 1. New account creation, log in, log out, and demo login
+## 1. New user creation, log in, log out, and demo user login
 * Users can sign up, log in, and log out
-* Users can use a demo log in to try the site
-* When logging out, users are redirected to the Splash Page
-* Logged out users are redirected to the Splash page
-  * Users that aren't logged in can only access the Splash page that contains the Login/Sign up features
+* Users can use a demo login to try the site
+* When logging out, users are redirected to the Homepage Page
+* Logged out users are redirected to the Homepage page
+  * Users that aren't logged in can only access the Homepage page that contains the Login/Sign up features
 
 ## 2. Businesses (CRUD)
 * Create: Users can add Businesses
