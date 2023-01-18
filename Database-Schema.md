@@ -3,8 +3,7 @@
 | Column names  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | PK, not null |
-| username  | Content Cell  |
-| email  | Content Cell  |
-| password  | Content Cell  |
-
-
+| first_name  | string  | not null |
+| last_name  | string  | not null |
+| email  | string  | unique, not null |
+| password  | string  | not null |
